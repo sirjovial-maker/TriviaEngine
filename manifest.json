@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-19T00:13:36.681Z",
+  "totalCategories": 6,
+  "totalEntries": 24,
+  "categories": [
+    {
+      "id": "cinema",
+      "label": "سینما",
+      "color": "#D4AF37",
+      "icon": "🎬",
+      "files": [
+        "knowledge/cinema.json"
+      ],
+      "entryCount": 4
+    },
+    {
+      "id": "football",
+      "label": "فوتبال",
+      "color": "#3FB68B",
+      "icon": "⚽",
+      "files": [
+        "knowledge/football.json"
+      ],
+      "entryCount": 4
+    },
+    {
+      "id": "geography",
+      "label": "جغرافیا",
+      "color": "#6FB7C9",
+      "icon": "🌍",
+      "files": [
+        "knowledge/geography.json"
+      ],
+      "entryCount": 4
+    },
+    {
+      "id": "history",
+      "label": "تاریخ",
+      "color": "#C97D6B",
+      "icon": "🏛️",
+      "files": [
+        "knowledge/history.json"
+      ],
+      "entryCount": 4
+    },
+    {
+      "id": "literature",
+      "label": "ادبیات",
+      "color": "#D4AF37",
+      "icon": "📖",
+      "files": [
+        "knowledge/literature.json"
+      ],
+      "entryCount": 4
+    },
+    {
+      "id": "science",
+      "label": "علم",
+      "color": "#6FB7C9",
+      "icon": "🔬",
+      "files": [
+        "knowledge/science.json"
+      ],
+      "entryCount": 4
+    }
+  ]
+}
